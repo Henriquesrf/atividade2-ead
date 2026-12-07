@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Atividades de Navegação",
+    "slug": "atividades-navegacao",
+    "version": "1.0.0",
+    "scheme": "atividadesnavegacao",
+    "plugins": ["expo-router"],
+    "userInterfaceStyle": "light"
+  }
+}
